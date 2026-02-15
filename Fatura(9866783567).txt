@@ -1,0 +1,47 @@
+Fatura #9866783567
+10-10-2022
+_______________________________________________
+Cliente #998970567
+	Tiago Rocha Costa
+	Madeira
+
+_______________________________________________
+Produto #98767
+	Ipobrufeno - medicamento para aliviação de dor de cabeça
+	Quantidade: 1 | Preço: 4.45
+	Prescrição do Médico: Dr.António Nunes
+	Taxa: 5.0%
+Valor s/Iva: 4.45$	Valor c/Iva: 4.6725$
+
+Produto #28930
+	Atum - peixe enlatado e salgado
+	Quantidade: 4 | Preço: 3.32
+	Categoria Alimentar: Enlatados
+	Taxa: 12.0%
+Valor s/Iva: 13.28$	Valor c/Iva: 14.873600000000001$
+
+Produto #26736
+	Lenços de papel - pacote de doze lenços cheiro a menta
+	Quantidade: 1 | Preço: 4.0
+Categoria Farmaceutica: Bem-estar
+	Taxa: 23.0%
+Valor s/Iva: 4.0$	Valor c/Iva: 4.92$
+
+Produto #34090
+	Leite em pó - produto para infantes
+	Quantidade: 2 | Preço: 5.4
+Categoria Farmaceutica: Bebés
+	Taxa: 23.0%
+Valor s/Iva: 10.8$	Valor c/Iva: 13.284$
+
+Produto #48594
+	Pão - broa de milho cozida
+	Quantidade: 7 | Preço: 0.75
+
+Número de Certificacoes: 4
+	Produto Biológico!
+	Taxa: 3.6%
+Valor s/Iva: 5.25$	Valor c/Iva: 5.439$
+
+_______________________________________________
+Total s/Iva: 37.78$	Total: 43.1891$

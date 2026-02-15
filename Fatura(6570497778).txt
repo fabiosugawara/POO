@@ -1,0 +1,33 @@
+Fatura #6570497778
+22-11-2024
+_______________________________________________
+Cliente #677545675
+	André Anjos da Silva
+	Madeira
+
+_______________________________________________
+Produto #87000
+	Rinialer - comprimidos anti-alérgicos
+	Quantidade: 1 | Preço: 9.1
+	Prescrição do Médico: Dr.Tiago Lopes
+	Taxa: 5.0%
+Valor s/Iva: 9.1$	Valor c/Iva: 9.555$
+
+Produto #44345
+	Creme - creme anti-queimaduras 
+	Quantidade: 1 | Preço: 7.75
+	Prescrição do Médico: Dr.Tiago Lopes
+	Taxa: 5.0%
+Valor s/Iva: 7.75$	Valor c/Iva: 8.137500000000001$
+
+Produto #33039
+	Batatas - batatas orgânicas saco cinco quilos
+	Quantidade: 1 | Preço: 6.65
+
+Número de Certificacoes: 3
+	Produto Biológico!
+	Taxa: 4.5%
+Valor s/Iva: 6.65$	Valor c/Iva: 6.94925$
+
+_______________________________________________
+Total s/Iva: 23.5$	Total: 24.641750000000002$

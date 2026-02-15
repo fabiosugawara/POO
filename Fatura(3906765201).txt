@@ -1,0 +1,40 @@
+Fatura #3906765201
+11-11-2020
+_______________________________________________
+Cliente #345654768
+	Rodrigo Antunes
+	Açores
+
+_______________________________________________
+Produto #66785
+	Água - agua mineral
+	Quantidade: 5 | Preço: 2.2
+
+Número de Certificações: 4
+	Produto Biológico!
+	Taxa: 2.7%
+Valor s/Iva: 11.0$	Valor c/Iva: 11.296999999999999$
+
+Produto #88090
+	Spray Nasal - spray de água salgada para congestão nasal
+	Quantidade: 1 | Preço: 5.66
+Categoria Farmaceutica: Bem-estar
+	Taxa: 23.0%
+Valor s/Iva: 5.66$	Valor c/Iva: 6.9618$
+
+Produto #00907
+	Champô para Animais - champô anti-pulgas 
+	Quantidade: 3 | Preço: 8.0
+Categoria Farmaceutica: Animais
+	Taxa: 22.0%
+Valor s/Iva: 24.0$	Valor c/Iva: 29.28$
+
+Produto #33234
+	Creme - creme facial mosturizador
+	Quantidade: 2 | Preço: 7.35
+Categoria Farmaceutica: Beleza
+	Taxa: 23.0%
+Valor s/Iva: 14.7$	Valor c/Iva: 18.081$
+
+_______________________________________________
+Total s/Iva: 55.36$	Total: 65.6198$

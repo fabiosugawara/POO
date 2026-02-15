@@ -1,0 +1,33 @@
+Fatura #3324567123
+07-12-2004
+_______________________________________________
+Cliente #324234567
+	João Pedro António
+	Portugal Continental
+
+_______________________________________________
+Produto #23235
+	Maçã Rocha - fruta orgânica crescida sem pesticidas
+	Quantidade: 5 | Preço: 2.2
+
+	Produto Biológico!
+	Taxa: 20.7%
+Valor s/Iva: 11.0$	Valor c/Iva: 13.277000000000001$
+
+Produto #67825
+	Feijão - enlatado de feijão preto
+	Quantidade: 2 | Preço: 3.0
+	Categoria Alimentar: Enlatados
+	Produto Biológico!
+	Taxa: 11.7%
+Valor s/Iva: 6.0$	Valor c/Iva: 6.702$
+
+Produto #54452
+	Vinho - bebida álcoolica com base em uva
+	Quantidade: 1 | Preço: 7.7
+	Categoria Alimentar: Vinho
+	Taxa: 14.0%
+Valor s/Iva: 7.7$	Valor c/Iva: 8.778$
+
+_______________________________________________
+Total s/Iva: 24.7$	Total: 28.756999999999998$
